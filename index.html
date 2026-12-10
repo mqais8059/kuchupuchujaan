@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A little gift for my favourite girl ♡</title>
+<style>
+:root{--plum:#54243f;--berry:#8f315d;--pink:#f28eae;--blush:#ffd3df;--cream:#fff7ef;--gold:#ffd98a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#54243f;font-family:"Trebuchet MS",Arial,sans-serif;background:radial-gradient(ellipse at 15% 10%,#ffb9cd 0,transparent 34%),radial-gradient(ellipse at 88% 85%,#ffbd91 0,transparent 32%),linear-gradient(135deg,#f47fa5,#d65b8c 52%,#9d477d);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:24px 24px}
+main{min-height:100vh;display:grid;place-items:center;padding:28px 15px;position:relative;z-index:1}
+.card{width:min(760px,100%);text-align:center;padding:clamp(24px,5vw,48px) clamp(16px,4vw,38px) 30px;background:linear-gradient(150deg,#fffaf4f5,#ffeaf0f5);border:2px solid #fff8f3;border-radius:34px;box-shadow:0 28px 80px #57223d55;position:relative;overflow:hidden}
+.card:before,.card:after{content:"✦";position:absolute;color:#ef9ab5;font-size:28px;opacity:.7}.card:before{top:22px;left:25px}.card:after{right:27px;bottom:25px}
+.kicker{display:inline-block;background:#ffe0e9;color:#a34368;border:1px solid #f6b2c8;border-radius:30px;padding:8px 15px;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:bold}
+h1{font:normal clamp(2.25rem,7vw,3.8rem)/1.08 Georgia,serif;color:#9c3c66;margin:18px 0 12px;text-shadow:0 2px #fff}
+.sub{font-size:1.04rem;line-height:1.7;max-width:520px;margin:0 auto;color:#815064}
+.scene{height:330px;max-width:510px;margin:8px auto 0;position:relative;display:grid;place-items:center}
+.penguin-svg{width:min(100%,430px);height:320px;overflow:visible;filter:drop-shadow(0 15px 12px #722c4c30);animation:floaty 3s ease-in-out infinite}
+.spark{position:absolute;color:#e6a43f;font-size:25px;animation:twinkle 2s ease-in-out infinite}.s1{top:45px;left:18%}.s2{top:92px;right:15%;animation-delay:.7s}.s3{bottom:44px;left:20%;animation-delay:1.2s}
+.hint{font-size:.94rem;color:#a04c6d;font-weight:bold;margin:0 0 13px}
+button{font:inherit;cursor:pointer;border:0}
+.primary{border-radius:30px;padding:14px 26px;background:linear-gradient(135deg,#bd4f79,#91345e);color:white;font-weight:bold;box-shadow:0 8px 0 #762849,0 13px 25px #a33f6840;transition:transform .2s,box-shadow .2s}
+.primary:hover{transform:translateY(-3px);box-shadow:0 11px 0 #762849,0 17px 28px #a33f6840}
+.primary:active{transform:translateY(4px);box-shadow:0 3px 0 #762849}
+.hidden{display:none!important}.reveal{max-width:590px;margin:23px auto 0;animation:rise .65s ease both}
+.note{background:linear-gradient(135deg,#fff,#fff1f4);border:2px solid #f3b3c8;border-radius:24px;padding:22px;box-shadow:0 9px 25px #a84d7020}
+.note h2{font:normal 1.9rem Georgia,serif;color:#a6426b;margin:0 0 8px}.note p{line-height:1.7;margin:0;color:#805066}
+.gifts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px auto}
+.tile{border:1px solid #efabc1;border-radius:20px;padding:16px 10px;background:linear-gradient(145deg,#ffe0e9,#ffc4d5);color:#803b5b;box-shadow:0 6px 0 #e99ab5,0 10px 20px #8f315d15;transition:.2s}
+.tile:hover{transform:translateY(-4px) rotate(-1deg);background:linear-gradient(145deg,#ffd0df,#ffb4ca)}
+.tile span{display:block;font-size:2rem;margin-bottom:5px}.tile small{display:block;font-size:.8rem;font-weight:normal;margin-top:5px;line-height:1.35}.tile.done{background:linear-gradient(145deg,#f7b2c8,#f5a0bd);outline:2px solid white}
+.detail{background:#fffaf6;border:2px solid #f3b3c8;border-radius:22px;padding:22px;line-height:1.8;color:#75445b;box-shadow:0 10px 25px #a84d7020;animation:rise .4s}
+.final{font:normal clamp(1.35rem,4vw,1.7rem)/1.5 Georgia,serif;color:#9e3d68;margin:20px auto;padding:18px;background:#ffe4eb;border-radius:20px}
+footer{font-size:.8rem;color:#ae6a82;margin-top:26px}
+.heart{position:fixed;bottom:-35px;z-index:5;pointer-events:none;animation:floatup 6s linear forwards}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes floatup{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@keyframes twinkle{50%{transform:scale(1.35) rotate(18deg);opacity:.55}}
+@media(max-width:480px){.scene{height:280px}.penguin-svg{height:275px}.gifts{gap:10px}.tile{padding:14px 6px}.card{border-radius:26px}}
+</style></head>
+<body><main><section class="card">
+<div class="kicker">a tiny surprise for my favourite girl</div>
+<h1>For my cutesy baby ♡</h1>
+<p class="sub" id="intro">I got you a little something, jaan. A tiny box filled with a few things I wish I could give you every day.</p>
+<div class="scene" id="scene">
+<span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">♡</span>
+<svg class="penguin-svg" viewBox="0 0 440 330" role="img" aria-label="A cute penguin hugging a pink present">
+<defs>
+ <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#485064"/><stop offset="1" stop-color="#202638"/></linearGradient>
+ <linearGradient id="gift" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9fbd"/><stop offset="1" stop-color="#e95f91"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe9a8"/><stop offset="1" stop-color="#f6bd58"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<ellipse cx="218" cy="298" rx="125" ry="13" fill="#9d4b6d" opacity=".15" filter="url(#shadow)"/>
+<!-- penguin body -->
+<ellipse cx="215" cy="190" rx="104" ry="119" fill="url(#dark)"/>
+<ellipse cx="215" cy="207" rx="72" ry="91" fill="#fff9f0"/>
+<!-- head -->
+<circle cx="215" cy="91" r="78" fill="url(#dark)"/>
+<ellipse cx="215" cy="112" rx="59" ry="48" fill="#fff9f0"/>
+<!-- eyes and cheeks -->
+<ellipse cx="187" cy="91" rx="7" ry="10" fill="#202638"/><ellipse cx="243" cy="91" rx="7" ry="10" fill="#202638"/>
+<circle cx="189" cy="87" r="2.5" fill="white"/><circle cx="245" cy="87" r="2.5" fill="white"/>
+<ellipse cx="168" cy="119" rx="12" ry="7" fill="#f6a0b6" opacity=".8"/><ellipse cx="262" cy="119" rx="12" ry="7" fill="#f6a0b6" opacity=".8"/>
+<path d="M202 111 Q215 123 228 111 Q215 139 202 111" fill="#f5ad51"/>
+<!-- feet -->
+<ellipse cx="170" cy="293" rx="27" ry="12" fill="#f2a64f" transform="rotate(-10 170 293)"/><ellipse cx="257" cy="293" rx="27" ry="12" fill="#f2a64f" transform="rotate(10 257 293)"/>
+<!-- flippers behind gift, curled around it -->
+<path d="M128 173 C91 171 83 215 111 239 C130 254 151 238 159 222" fill="none" stroke="#30394d" stroke-width="28" stroke-linecap="round"/>
+<path d="M302 171 C340 171 347 213 320 239 C301 255 281 239 272 221" fill="none" stroke="#30394d" stroke-width="28" stroke-linecap="round"/>
+<!-- gift box held against belly -->
+<g id="present">
+ <rect x="142" y="174" width="148" height="112" rx="13" fill="url(#gift)" stroke="#fff0f4" stroke-width="5"/>
+ <path d="M203 177 H231 V283 H203Z" fill="url(#gold)"/>
+ <path d="M145 207 H287" stroke="#ffdce6" stroke-width="3" opacity=".8"/>
+ <rect x="132" y="163" width="168" height="31" rx="10" fill="#ffb4c9" stroke="#fff0f4" stroke-width="5"/>
+ <path d="M204 164 C164 145 169 119 194 132 C208 139 215 153 216 166 C224 149 242 125 257 137 C274 152 247 169 216 173" fill="none" stroke="#f2bd60" stroke-width="11" stroke-linecap="round"/>
+ <path d="M215 174 C205 186 196 196 189 200 M217 174 C229 185 239 194 246 199" fill="none" stroke="#f2bd60" stroke-width="8" stroke-linecap="round"/>
+ <path d="M154 222 Q216 243 278 222" fill="none" stroke="#e95f91" stroke-width="3" opacity=".6"/>
+ <text x="216" y="263" text-anchor="middle" font-size="22" fill="#fff7f0">♡</text>
+</g>
+<!-- little flipper tips over box edges -->
+<path d="M126 211 Q136 226 151 221" fill="none" stroke="#485064" stroke-width="16" stroke-linecap="round"/>
+<path d="M304 211 Q294 226 279 221" fill="none" stroke="#485064" stroke-width="16" stroke-linecap="round"/>
+</svg></div>
+<p class="hint" id="hint">tap the little present to open it ♡</p>
+<button class="primary" id="openBtn">Open your surprise ♡</button>
+<div class="reveal hidden" id="reveal">
+ <div class="note"><h2>Hehe, it's all for you!</h2><p>Every little thing in this box is here to remind you how loved you are. Open them one by one, my baby.</p></div>
+ <div class="gifts">
+  <button class="tile" data-gift="best"><span>🫶</span>My best friend<small>the person I tell everything to</small></button>
+  <button class="tile" data-gift="favourite"><span>🐧</span>My favourite person<small>my favourite part of every day</small></button>
+  <button class="tile" data-gift="reminder"><span>💗</span>A little reminder<small>for the days you need one</small></button>
+  <button class="tile" data-gift="love"><span>🎀</span>One last thing<small>the biggest one of all</small></button>
+ </div>
+ <div class="detail hidden" id="detail" aria-live="polite"></div>
+ <div class="final hidden" id="final">In every version of every day, I'd still want you in mine. I love you so, so, so much, my baby. MWAHHH ♡</div>
+</div>
+<footer>made with a whole lot of love, just for you ♡</footer>
+</section></main>
+<script>
+const btn=document.getElementById('openBtn'),reveal=document.getElementById('reveal');
+function openBox(){if(btn.classList.contains('hidden'))return;btn.classList.add('hidden');document.getElementById('hint').textContent='a little something, just for you 🥹';setTimeout(()=>{reveal.classList.remove('hidden');document.getElementById('intro').textContent='A few little reminders from me to you, my favourite girl.';hearts(22)},250)}
+btn.onclick=openBox;
+const messages={
+best:'You are so much more than my girlfriend, jaan. You are my best friend, my safe place, and the person I want to tell every little thing to. I love that I get to share my days with you.',
+favourite:'You are genuinely my favourite person. Even the most ordinary day feels better when I get to talk to you. I never get tired of having you around; I just want more little moments with you.',
+reminder:'You do not have to be happy or energetic all the time, my baby. You can have quiet days, tired days, and days when nothing feels right. I love you through every single one. Please be gentle with yourself.',
+love:'I love you so, so, so much. I love being yours, I love being your person, and I love that out of everyone in this world, I get to call you my favourite. Bas ap ho sath tau sai rehta saab. MWAHHH, my kuchupuchu.'
+};
+document.querySelectorAll('.tile').forEach(t=>t.onclick=()=>{const k=t.dataset.gift,d=document.getElementById('detail');d.textContent=messages[k];d.classList.remove('hidden');document.querySelectorAll('.tile').forEach(x=>x.classList.toggle('done',x===t));document.getElementById('final').classList.toggle('hidden',k!=='love');if(k==='love')hearts(32)});
+function hearts(n){const symbols=['♡','♥','💕','✨','💗'];for(let i=0;i<n;i++){const h=document.createElement('span');h.className='heart';h.textContent=symbols[Math.random()*symbols.length|0];h.style.left=Math.random()*100+'vw';h.style.fontSize=(15+Math.random()*21)+'px';h.style.animationDuration=(4+Math.random()*4)+'s';document.body.append(h);setTimeout(()=>h.remove(),8500)}}
+</script></body></html>
